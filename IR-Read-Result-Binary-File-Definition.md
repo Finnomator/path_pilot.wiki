@@ -1,5 +1,3 @@
-# IR Read Result Binary File Definition
-
 This page defines the structure of the binary file format used to store IR read results. Each file consists of a **resolution header** followed by a series of **64-bit measurements**.
 
 ## File Structure
