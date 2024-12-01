@@ -1,8 +1,9 @@
 This page defines the structure of the binary file format used to store IR read results. Each file consists of a **resolution header** followed by a series of **64-bit measurements**.
 
 ## File Structure
-1. **Resolution Header**: The file begins with a 16-bit unsigned integer that represents the delay between each measurement in milliseconds.
-2. **Measurement Data**: After the header, the file contains a series of 64-bit entries, each representing a single measurement.
+1. **Version Header**: The file begins with a 16-bit unsigned integer that specifies the version of the file format.
+2. **Resolution Header** 16-bit unsigned integer that represents the delay between each measurement in milliseconds
+3. **Measurement Data**: After the header, the file contains a series of 64-bit entries, each representing a single measurement.
 
 ## 64-bit Measurement Format
 
