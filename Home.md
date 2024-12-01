@@ -1,1 +1,1 @@
-Welcome to the robi_line_drawer wiki!
+Welcome to the Path Pilot wiki!
