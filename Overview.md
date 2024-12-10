@@ -1,9 +1,3 @@
-# Overview
-
-This section provides an overview of the features and capabilities of **Path Pilot**.
-
----
-
 ## Instructions
 
 Easily preview and edit drive instructions with Path Pilot.
