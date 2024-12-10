@@ -87,7 +87,7 @@ Readings above the threshold will be hidden.
 
 #### **Path Approximation Settings**
 
-Enable **IR Path Approximation** in the visibility menu (bottom-left, eye icon) to calculate and display the approximated path (blue line). This tool reconstructs the black line that a line-following robot is designed to follow, such as [[this example](https://projecthub.arduino.cc/lightthedreams/line-following-robot-34b1d3)](https://projecthub.arduino.cc/lightthedreams/line-following-robot-34b1d3).
+Enable **IR Path Approximation** in the visibility menu (bottom-left, eye icon) to calculate and display the approximated path (blue line). This tool reconstructs the black line that a line-following robot is designed to follow, such as [this example](https://projecthub.arduino.cc/lightthedreams/line-following-robot-34b1d3).
 
 <p align="center">
     <img src="https://github.com/user-attachments/assets/54add745-a1b3-45bb-bcf3-33996d558657" height="300">
